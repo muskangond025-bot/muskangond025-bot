@@ -37,10 +37,9 @@ A premium streetwear storefront concept with product categories, curated collect
 - [Source Code](https://github.com/muskangond025-bot/Drip-hunter)
 
 ### 2. DripHunter — Mobile Shopping App
-A mobile-first shopping experience for discovering sneakers, apparel, and accessories.
+A mobile-first shopping experience for discovering sneakers, apparel, and accessories. The repository includes a mobile screen preview.
 
-- [App Preview](https://github.com/muskangond025-bot/driphunter-app)
-- [Source Code](https://github.com/muskangond025-bot/driphunter-app)
+- [Source Code & App Preview](https://github.com/muskangond025-bot/driphunter-app)
 
 ### 3. Sarvadnya — Generator Rental Website
 A service website presenting on-site generator rentals and temporary power solutions for events and venues.
