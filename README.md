@@ -30,25 +30,37 @@ During my internship at **Avhad Enterprises**, I contributed to website design a
 
 ## Featured Projects
 
-### 1. DripHunter — Streetwear E-commerce
+### 1. DripHunter — Streetwear E-commerce Website
 A premium streetwear storefront concept with product categories, curated collections, promotional sections, and shopping-focused UI.
 
 - [Live Website](https://driphunter-frontend.vercel.app/)
 - [Source Code](https://github.com/muskangond025-bot/Drip-hunter)
 
-### 2. Make My Vid — Creative Studio Website
+### 2. DripHunter — Mobile Shopping App
+A mobile-first shopping experience for discovering sneakers, apparel, and accessories.
+
+- [App Preview](https://github.com/muskangond025-bot/driphunter-app)
+- [Source Code](https://github.com/muskangond025-bot/driphunter-app)
+
+### 3. Sarvadnya — Generator Rental Website
+A service website presenting on-site generator rentals and temporary power solutions for events and venues.
+
+- [Live Website](https://sarvadnya-gen-frontend-bay.vercel.app/)
+- [Source Code](https://github.com/muskangond025-bot/sarvadnya-generator-frontend)
+
+### 4. Make My Vid — Creative Studio Website
 A cinematic website for a video production and creative studio, presenting services, commercial work, and an editorial visual experience.
 
 - [Live Website](https://make-my-video.vercel.app/)
 - [Source Code](https://github.com/muskangond025-bot/make-my-video)
 
-### 3. Event Experience Website
-An event-focused website with event categories, services, featured events, venue information, testimonials, and enquiry-oriented sections. The live deployment currently uses the `studyabroads` URL.
+### 5. Global Path — Study Abroad Website
+A study abroad website presenting international education guidance, university options, scholarships, services, and admissions information.
 
 - [Live Website](https://muskangond025-bot.github.io/studyabroads/)
 - [Source Code](https://github.com/muskangond025-bot/studyabroads)
 
-### 4. Southern Serenade — Digital Wedding Invitation
+### 6. Southern Serenade — Digital Wedding Invitation
 An interactive wedding invitation experience with event details, schedule, venue directions, countdown, and RSVP form.
 
 - [Live Website](https://engagement-navy-six.vercel.app/)
